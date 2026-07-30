@@ -27,6 +27,13 @@ const SIBLING_SITES: { name: string; host: string; featured?: boolean }[] = [
   { name: "NetPulse", host: "netpulse.shuttlelab.org" },
 ];
 
+const TOOL_PAGES: { href: string; key: string }[] = [
+  { href: "/tools/certificate-maker", key: "certificateMaker" },
+  { href: "/tools/label-printing", key: "labelPrinting" },
+  { href: "/tools/name-badge-maker", key: "nameBadgeMaker" },
+  { href: "/tools/graph-paper-maker", key: "graphPaperMaker" },
+];
+
 export default function Footer() {
   const t = useTranslations();
 
@@ -60,6 +67,19 @@ export default function Footer() {
               {t("common.paperStudioCredit")} {t("common.paperStudioCreditLink")}
             </a>
           </p>
+          <div className="flex flex-col items-center gap-1.5 pt-1">
+            <span className="text-xs uppercase tracking-wider text-muted-foreground/70">{t("common.tools")}</span>
+            <nav className="flex items-center gap-x-2 gap-y-1 flex-wrap justify-center max-w-3xl">
+              {TOOL_PAGES.map((p, idx, arr) => (
+                <span key={p.href} className="flex items-center gap-x-2">
+                  <Link href={p.href} className="hover:text-foreground transition-colors">
+                    {t(`toolPages.${p.key}.title`)}
+                  </Link>
+                  {idx < arr.length - 1 && <span className="text-muted-foreground/30">·</span>}
+                </span>
+              ))}
+            </nav>
+          </div>
           <div className="flex flex-col items-center gap-1.5 pt-1">
             <span className="text-xs uppercase tracking-wider text-muted-foreground/70">{t("common.alsoFrom")}</span>
             <div className="flex items-center gap-x-2 gap-y-1 flex-wrap justify-center max-w-3xl">
