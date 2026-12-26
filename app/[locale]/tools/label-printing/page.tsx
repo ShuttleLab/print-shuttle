@@ -66,12 +66,12 @@ const howToSchema = {
 const techArticleSchema = {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  headline: "Label Printing Templates — Free Online Label Designer",
-  description: "Create and print product labels, shipping labels, and barcode labels in your browser. Supports 40 barcode formats and Excel batch printing.",
+  headline: "Free Label Maker — Create Shipping & Product Labels Online",
+  description: "Create labels online free with Print Shuttle's label generator. Design and print shipping labels, product labels, and barcode labels from Excel — 40 barcode formats, no signup.",
   author: { "@type": "Organization", name: "ShuttleLab" },
   publisher: { "@type": "Organization", name: "ShuttleLab", url: "https://shuttlelab.org" },
   datePublished: "2026-06-01",
-  dateModified: "2026-06-08",
+  dateModified: "2026-12-26",
   url: "https://print.shuttlelab.org/tools/label-printing/",
 };
 
@@ -99,9 +99,9 @@ export default async function LabelPrintingPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <article className="max-w-4xl mx-auto px-4 py-12 sm:px-6 lg:px-8 prose prose-slate dark:prose-invert">
-        <h1>Label Printing Templates — Free Online Label Designer</h1>
+        <h1>Free Label Maker — Create Shipping &amp; Product Labels Online</h1>
         <p className="lead">
-          Create and print product labels, shipping labels, barcode labels, and inventory tags directly in your browser. Print Shuttle is a free label designer supporting 40 barcode formats and Excel batch printing — no software installation or account required.
+          Create labels online free with Print Shuttle&apos;s label generator. Design and print shipping labels, product labels, barcode labels, and inventory tags directly in your browser — with 40 barcode formats and Excel batch printing. No software installation or account required.
         </p>
 
         <h2>What Is a Label Printing Tool?</h2>

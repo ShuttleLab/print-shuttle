@@ -66,12 +66,12 @@ const howToSchema = {
 const techArticleSchema = {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  headline: "Name Badge Maker — Free Printable ID Badge Designer",
-  description: "Design and print name badges, ID cards, and event badges in your browser. Import Excel data to batch-generate badges with photos and barcodes.",
+  headline: "Name Badge Maker — Free Online ID Badge Maker & Designer",
+  description: "Design and print name badges, ID cards, and event badges online free. Import Excel data to batch-generate badges with photos, logos, and QR codes — no signup.",
   author: { "@type": "Organization", name: "ShuttleLab" },
   publisher: { "@type": "Organization", name: "ShuttleLab", url: "https://shuttlelab.org" },
   datePublished: "2026-06-01",
-  dateModified: "2026-06-08",
+  dateModified: "2026-12-26",
   url: "https://print.shuttlelab.org/tools/name-badge-maker/",
 };
 
@@ -99,9 +99,9 @@ export default async function NameBadgeMakerPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <article className="max-w-4xl mx-auto px-4 py-12 sm:px-6 lg:px-8 prose prose-slate dark:prose-invert">
-        <h1>Name Badge Maker — Free Printable ID Badge Designer</h1>
+        <h1>Name Badge Maker — Free Online ID Badge Maker &amp; Designer</h1>
         <p className="lead">
-          Design and print professional name badges, ID cards, and event badges directly in your browser. Print Shuttle is a free badge maker supporting Excel batch printing with photos and QR codes — no software installation or account required.
+          Design and print professional name badges, ID cards, and event badges online free, directly in your browser. Print Shuttle is a free online badge maker supporting Excel batch printing with photos, logos, and QR codes — no software installation or account required.
         </p>
 
         <h2>What Is a Name Badge Maker?</h2>
